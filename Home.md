@@ -4,5 +4,5 @@ ____________________________________
 | Columna | Columna 2  | Columna 3 |
 |---------|------------|-----------|
 | Celda 1 |  Celda 2   |  Celda 3  |
-|Capital  |            |-----------|
+| Celda 4 |  Celda 5   |  Celda 6  |
 
