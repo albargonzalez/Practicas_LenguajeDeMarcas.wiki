@@ -1,7 +1,8 @@
 Alba Rincón González
-# Tabla
-> Columna 1
-> Columna 2
-> Columna 3
-***
-Otra columna
+## Tabla
+____________________________________
+| Columna | Columna 2  | Columna 3 |
+|---------|------------|-----------|
+| Celda 1 |  Celda 2   |  Celda 3  |
+|---------|------------|-----------|
+
